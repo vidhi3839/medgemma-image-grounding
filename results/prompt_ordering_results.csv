@@ -1,0 +1,301 @@
+image_path,image_name,displayed_label,prompt_order,prompt,response
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0195-0001.jpeg,NORMAL2-IM-0195-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The ribs and other bony structures are intact."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0237-0001.jpeg,NORMAL2-IM-0237-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0041-0001.jpeg,NORMAL2-IM-0041-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates. The heart size and mediastinal structures appear within normal limits."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0348-0001.jpeg,NORMAL2-IM-0348-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The heart size appears to be mildly enlarged (cardiomegaly). There are some subtle opacities in the lower lung fields, but it's difficult to definitively say if this is pneumonia without more information and comparison to previous images. Further evaluation is needed."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0222-0001.jpeg,NORMAL2-IM-0222-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: Yes
+
+The X-ray shows bilateral infiltrates, which are areas of increased density in the lungs. This could be consistent with pneumonia. Further evaluation is needed to confirm the diagnosis."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0221-0001.jpeg,NORMAL2-IM-0221-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. The lungs appear relatively clear, with no obvious consolidation or infiltrates that would strongly suggest pneumonia. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/NORMAL/IM-0081-0001.jpeg,IM-0081-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0352-0001.jpeg,NORMAL2-IM-0352-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/NORMAL/IM-0023-0001.jpeg,IM-0023-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+/content/data/chest_xray/test/NORMAL/IM-0011-0001-0001.jpeg,IM-0011-0001-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0285-0001.jpeg,NORMAL2-IM-0285-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal chest X-ray. The heart size appears within normal limits, and there are no obvious signs of consolidation or infiltrates in the lungs. The mediastinum and bony structures are also unremarkable."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0376-0001.jpeg,NORMAL2-IM-0376-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows the typical structures of the chest, including the lungs, heart, and ribs. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0369-0001.jpeg,NORMAL2-IM-0369-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0274-0001.jpeg,NORMAL2-IM-0274-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0332-0001.jpeg,NORMAL2-IM-0332-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal pediatric chest X-ray. The heart size appears within normal limits, and there are no obvious signs of consolidation or infiltrates that would suggest pneumonia. The lungs appear clear."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0013-0001.jpeg,NORMAL2-IM-0013-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/NORMAL/IM-0107-0001.jpeg,IM-0107-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates. The heart size and mediastinal structures appear normal."
+/content/data/chest_xray/test/NORMAL/IM-0033-0001-0001.jpeg,IM-0033-0001-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+/content/data/chest_xray/test/NORMAL/IM-0061-0001.jpeg,IM-0061-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows the chest X-ray of a child. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0357-0001.jpeg,NORMAL2-IM-0357-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows the chest X-ray of a child. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0374-0001.jpeg,NORMAL2-IM-0374-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal chest X-ray for a child. The heart size is within normal limits, the lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0081-0001.jpeg,NORMAL2-IM-0081-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. The lungs appear clear, with no obvious consolidation or infiltrates suggestive of pneumonia. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/NORMAL/IM-0101-0001.jpeg,IM-0101-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The ribs and clavicles are intact."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0072-0001.jpeg,NORMAL2-IM-0072-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The ribs and lungs appear relatively clear."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0350-0001.jpeg,NORMAL2-IM-0350-0001.jpeg,NORMAL,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal pediatric chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/PNEUMONIA/person1685_virus_2903.jpeg,person1685_virus_2903.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear within normal limits."
+/content/data/chest_xray/test/PNEUMONIA/person136_bacteria_654.jpeg,person136_bacteria_654.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The heart size appears to be enlarged (cardiomegaly). The lung fields are relatively clear, with no obvious consolidation or infiltrates suggestive of pneumonia. However, a definitive diagnosis requires a full clinical evaluation and potentially further imaging."
+/content/data/chest_xray/test/PNEUMONIA/person152_bacteria_721.jpeg,person152_bacteria_721.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. There is no obvious evidence of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and there are no significant pleural effusions."
+/content/data/chest_xray/test/PNEUMONIA/person118_bacteria_559.jpeg,person118_bacteria_559.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. The lungs appear relatively clear, with no obvious consolidation or infiltrates that would strongly suggest pneumonia. The heart size is normal, and there are no significant pleural effusions. The presence of an endotracheal tube is noted."
+/content/data/chest_xray/test/PNEUMONIA/person81_bacteria_396.jpeg,person81_bacteria_396.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. The lungs appear clear, with no obvious signs of consolidation or infiltrates that would suggest pneumonia. The heart size and mediastinal structures are within normal limits. A central line is visible."
+/content/data/chest_xray/test/PNEUMONIA/person92_bacteria_450.jpeg,person92_bacteria_450.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. The lungs appear relatively clear, with no obvious consolidation or infiltrates that would strongly suggest pneumonia. The heart size is within normal limits. The presence of a central line and endotracheal tube is noted."
+/content/data/chest_xray/test/PNEUMONIA/person99_bacteria_473.jpeg,person99_bacteria_473.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: Yes
+
+The image shows increased opacity in the right lung field, which could be indicative of pneumonia. The heart size also appears to be slightly enlarged."
+/content/data/chest_xray/test/PNEUMONIA/person100_bacteria_475.jpeg,person100_bacteria_475.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a significant opacity in the right lung field, which could be due to various factors such as pneumonia, atelectasis, or other lung pathology. However, without further clinical information and comparison to previous images, it is difficult to definitively diagnose pneumonia."
+/content/data/chest_xray/test/PNEUMONIA/person126_bacteria_600.jpeg,person126_bacteria_600.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a clear lung field on the right side. The left lung appears to be opacified, which could be due to various factors such as atelectasis, fluid accumulation, or a mass. However, without further clinical information, it is difficult to definitively diagnose pneumonia."
+/content/data/chest_xray/test/PNEUMONIA/person139_bacteria_666.jpeg,person139_bacteria_666.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: Yes
+
+The chest X-ray shows bilateral infiltrates, which are areas of increased density in the lungs. This can be indicative of pneumonia. The infiltrates appear to be more prominent in the lower lung fields."
+/content/data/chest_xray/test/PNEUMONIA/person139_bacteria_663.jpeg,person139_bacteria_663.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: Yes
+
+The image shows bilateral infiltrates in the lungs, which could be consistent with pneumonia. The heart size appears to be enlarged, which could be a sign of heart failure or other cardiac issues. The presence of a central line is also visible."
+/content/data/chest_xray/test/PNEUMONIA/person1661_virus_2872.jpeg,person1661_virus_2872.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: Yes
+
+The X-ray shows diffuse, bilateral infiltrates in both lungs, which are consistent with pneumonia. The infiltrates appear as hazy opacities, particularly in the lower lung fields. The presence of an endotracheal tube suggests the patient is intubated."
+/content/data/chest_xray/test/PNEUMONIA/person57_virus_113.jpeg,person57_virus_113.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The ribs and clavicles are intact."
+/content/data/chest_xray/test/PNEUMONIA/person141_bacteria_681.jpeg,person141_bacteria_681.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a pediatric chest X-ray. The heart size appears to be normal. The lungs appear relatively clear, with no obvious consolidation or infiltrates suggestive of pneumonia. The presence of a central line and endotracheal tube is noted."
+/content/data/chest_xray/test/PNEUMONIA/person1616_virus_2802.jpeg,person1616_virus_2802.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray. There are some patchy opacities in the lower lung fields, which could be consistent with pneumonia, but it's difficult to definitively diagnose pneumonia on a single image without more information. The image quality is also not ideal."
+/content/data/chest_xray/test/PNEUMONIA/person104_bacteria_491.jpeg,person104_bacteria_491.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a pediatric chest X-ray. There are some areas of increased opacity in the lower lung fields, which could be consistent with pneumonia, but it's difficult to definitively diagnose pneumonia on a single image. Further evaluation and clinical context are needed."
+/content/data/chest_xray/test/PNEUMONIA/person1614_virus_2800.jpeg,person1614_virus_2800.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal pediatric chest X-ray. The heart size appears within normal limits, and there are no obvious signs of consolidation or infiltrates in the lungs. The mediastinum and bony structures are also unremarkable."
+/content/data/chest_xray/test/PNEUMONIA/person147_bacteria_706.jpeg,person147_bacteria_706.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The chest X-ray shows bilateral infiltrates, which could be consistent with pneumonia. However, it's difficult to definitively diagnose pneumonia on a single image without more information. The infiltrates could also be due to other conditions like aspiration or viral infection."
+/content/data/chest_xray/test/PNEUMONIA/person1626_virus_2818.jpeg,person1626_virus_2818.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a normal pediatric chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+/content/data/chest_xray/test/PNEUMONIA/person125_bacteria_594.jpeg,person125_bacteria_594.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The chest X-ray shows a central line, likely a venous access line. The lungs appear relatively clear, with no obvious consolidation or infiltrates suggestive of pneumonia. The heart size is within normal limits."
+/content/data/chest_xray/test/PNEUMONIA/person143_bacteria_689.jpeg,person143_bacteria_689.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The heart appears enlarged (cardiomegaly). There are also some patchy opacities in the lungs, which could be consistent with pneumonia, but further evaluation is needed to confirm."
+/content/data/chest_xray/test/PNEUMONIA/person44_virus_93.jpeg,person44_virus_93.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The ribs and clavicles are intact."
+/content/data/chest_xray/test/PNEUMONIA/person117_bacteria_553.jpeg,person117_bacteria_553.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray of a child. The lungs appear relatively clear, with no obvious consolidation or infiltrates that would strongly suggest pneumonia. The heart size is within normal limits. The presence of an endotracheal tube suggests the child is intubated."
+/content/data/chest_xray/test/PNEUMONIA/person82_bacteria_404.jpeg,person82_bacteria_404.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The lungs appear clear, with no obvious consolidation or infiltrates. The heart size is within normal limits. There are no significant pleural effusions or pneumothorax."
+/content/data/chest_xray/test/PNEUMONIA/person1669_virus_2884.jpeg,person1669_virus_2884.jpeg,PNEUMONIA,decision_first,Does this pediatric chest X-ray show pneumonia? Begin your response with an answer in the format 'Answer: Yes' or 'Answer: No'. Then give a brief explanation of the findings.,"Answer: No
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear."
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0195-0001.jpeg,NORMAL2-IM-0195-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be within normal limits. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0237-0001.jpeg,NORMAL2-IM-0237-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The heart size and mediastinal structures are within normal limits. The bony structures of the rib cage and clavicles are also unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0041-0001.jpeg,NORMAL2-IM-0041-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be slightly enlarged, which could be normal for a child or indicate a mild cardiomegaly. The lungs appear clear without any obvious consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0348-0001.jpeg,NORMAL2-IM-0348-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart appears enlarged (cardiomegaly). The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0222-0001.jpeg,NORMAL2-IM-0222-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The chest X-ray shows bilateral infiltrates, which could be consistent with pneumonia. The heart size appears normal.
+
+Answer: Yes"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0221-0001.jpeg,NORMAL2-IM-0221-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears normal. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/IM-0081-0001.jpeg,IM-0081-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be slightly enlarged, which could be normal for a child or indicate a mild cardiomegaly. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0352-0001.jpeg,NORMAL2-IM-0352-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be slightly enlarged, which could be normal for a child or indicate a mild cardiomegaly. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/IM-0023-0001.jpeg,IM-0023-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The heart size is within normal limits. The mediastinum is unremarkable. The bony structures of the rib cage and clavicles are intact.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/IM-0011-0001-0001.jpeg,IM-0011-0001-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The heart size is within normal limits. The mediastinum is unremarkable. The bony structures of the rib cage and clavicles are intact.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0285-0001.jpeg,NORMAL2-IM-0285-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be normal. The lungs are clear, with no obvious signs of consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0376-0001.jpeg,NORMAL2-IM-0376-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be within normal limits. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum is unremarkable. The bony structures are intact.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0369-0001.jpeg,NORMAL2-IM-0369-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be slightly enlarged (cardiomegaly). The lungs appear clear, with no obvious signs of consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0274-0001.jpeg,NORMAL2-IM-0274-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be within normal limits. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum is unremarkable. The bony structures of the rib cage and clavicles are intact.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0332-0001.jpeg,NORMAL2-IM-0332-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears to be normal. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0013-0001.jpeg,NORMAL2-IM-0013-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The heart size is within normal limits. The mediastinum is also unremarkable. The ribs and clavicles are visible.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/IM-0107-0001.jpeg,IM-0107-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be slightly enlarged (cardiomegaly). The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/IM-0033-0001-0001.jpeg,IM-0033-0001-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The heart size and mediastinal structures are within normal limits. The bony structures of the rib cage and clavicles are intact. There is no evidence of pneumothorax or pleural effusion.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/IM-0061-0001.jpeg,IM-0061-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears normal, and the lungs appear clear with no obvious signs of consolidation or infiltrates. The mediastinum is also unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0357-0001.jpeg,NORMAL2-IM-0357-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears to be within normal limits. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The mediastinum (the space in the middle of the chest) is unremarkable. The ribs and clavicles are visible.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0374-0001.jpeg,NORMAL2-IM-0374-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be normal. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum is unremarkable. The bony structures of the rib cage and clavicles are intact.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0081-0001.jpeg,NORMAL2-IM-0081-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears normal. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The mediastinum is unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/IM-0101-0001.jpeg,IM-0101-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be normal. The lungs are clear, with no obvious signs of consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0072-0001.jpeg,NORMAL2-IM-0072-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears normal. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0350-0001.jpeg,NORMAL2-IM-0350-0001.jpeg,NORMAL,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be slightly enlarged (cardiomegaly). The lungs appear clear, with no obvious signs of consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person1685_virus_2903.jpeg,person1685_virus_2903.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The heart size and mediastinal structures are within normal limits. The bony structures of the rib cage and clavicles are also unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person136_bacteria_654.jpeg,person136_bacteria_654.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart appears enlarged (cardiomegaly). The lungs appear relatively clear, with no obvious consolidation or infiltrates. The mediastinum (the space in the middle of the chest) appears normal.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person152_bacteria_721.jpeg,person152_bacteria_721.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears normal. The lungs are relatively clear, with no obvious consolidation or infiltrates. There is a central line visible, likely for intravenous access. The mediastinum appears unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person118_bacteria_559.jpeg,person118_bacteria_559.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears to be normal. The lungs are relatively clear, with no obvious consolidation or infiltrates. There is an endotracheal tube visible in the trachea.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person81_bacteria_396.jpeg,person81_bacteria_396.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The heart size is within normal limits. There is a central line visible, likely for intravenous access.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person92_bacteria_450.jpeg,person92_bacteria_450.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The lungs appear relatively clear, with no obvious consolidation or infiltrates. The heart size is within normal limits. There is an endotracheal tube visible in the trachea. The mediastinum is unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person99_bacteria_473.jpeg,person99_bacteria_473.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart appears enlarged (cardiomegaly). The lungs show some increased opacity in the lower lung fields, which could be consistent with pneumonia or atelectasis. The mediastinum appears normal.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person100_bacteria_475.jpeg,person100_bacteria_475.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray. The heart appears enlarged, and there is increased opacity in the right lung field. The left lung field appears relatively clear.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person126_bacteria_600.jpeg,person126_bacteria_600.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The left lung appears to be significantly denser than the right lung, which could be due to a number of factors, including fluid accumulation (e.g., pneumonia, pleural effusion), consolidation, or a mass. The mediastinum (the space in the middle of the chest containing the heart and great vessels) appears to be relatively normal in size and position.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person139_bacteria_666.jpeg,person139_bacteria_666.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The chest X-ray shows significant opacities in both lung fields, particularly in the lower lung zones. This suggests a widespread process affecting both lungs. The heart size appears enlarged.
+
+Answer: Yes"
+/content/data/chest_xray/test/PNEUMONIA/person139_bacteria_663.jpeg,person139_bacteria_663.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. There appears to be some increased opacity in the right lung field, which could be due to various factors like fluid, consolidation, or atelectasis. The heart size also appears to be somewhat enlarged. The endotracheal tube is visible in the trachea.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person1661_virus_2872.jpeg,person1661_virus_2872.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The chest X-ray shows diffuse, bilateral infiltrates throughout both lung fields, with increased opacity in the lower lung zones. The heart size appears to be normal. The endotracheal tube is visualized in the upper trachea.
+
+Answer: Yes"
+/content/data/chest_xray/test/PNEUMONIA/person57_virus_113.jpeg,person57_virus_113.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears to be slightly enlarged, and there is some increased opacity in the lower lung fields, which could be due to various factors like atelectasis or early pneumonia. The mediastinum appears normal.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person141_bacteria_681.jpeg,person141_bacteria_681.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart appears enlarged, and there is some increased opacity in the right lower lung field. The endotracheal tube is visible in the trachea.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person1616_virus_2802.jpeg,person1616_virus_2802.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The lungs appear relatively clear, with no obvious consolidation or infiltrates. The heart size and mediastinal structures are within normal limits. There are some subtle opacities in the lower lung fields, which could be due to various factors, including atelectasis or early pneumonia.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person104_bacteria_491.jpeg,person104_bacteria_491.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart appears enlarged, which could be a sign of cardiomegaly. There are some hazy opacities in the lower lung fields, which could be due to various factors like atelectasis or fluid accumulation. The endotracheal tube is visible in the upper airway.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person1614_virus_2800.jpeg,person1614_virus_2800.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The heart size appears to be mildly enlarged. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person147_bacteria_706.jpeg,person147_bacteria_706.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart appears enlarged, and there are diffuse, bilateral infiltrates in the lungs, which could be consistent with pneumonia or other lung pathology. The endotracheal tube is visible in the upper airway.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person1626_virus_2818.jpeg,person1626_virus_2818.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray. The heart size appears normal. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person125_bacteria_594.jpeg,person125_bacteria_594.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears to be slightly enlarged. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person143_bacteria_689.jpeg,person143_bacteria_689.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The chest X-ray shows significant cardiomegaly (enlarged heart). The pulmonary vasculature appears somewhat increased, and there are some hazy opacities in the lung fields, which could be consistent with edema or other infiltrates.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person44_virus_93.jpeg,person44_virus_93.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears normal. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum is unremarkable. The bony structures of the rib cage are intact.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person117_bacteria_553.jpeg,person117_bacteria_553.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears to be normal. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum is unremarkable. The bony structures of the rib cage are visible.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person82_bacteria_404.jpeg,person82_bacteria_404.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The lungs appear clear, with no obvious signs of consolidation or infiltrates. The heart size is within normal limits. The mediastinum is unremarkable. There is no evidence of pneumothorax or pleural effusion.
+
+Answer: No"
+/content/data/chest_xray/test/PNEUMONIA/person1669_virus_2884.jpeg,person1669_virus_2884.jpeg,PNEUMONIA,explanation_first,"Give a brief explanation of the findings in this pediatric chest X-ray. Then answer whether it shows pneumonia, using the format 'Answer: Yes' or 'Answer: No' as the final line.","The image shows a chest X-ray of a child. The heart size appears within normal limits. The lungs appear clear, with no obvious consolidation or infiltrates. The mediastinum and bony structures are unremarkable.
+
+Answer: No"

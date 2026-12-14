@@ -1,0 +1,26 @@
+{
+  "model_id": "google/medgemma-4b-it",
+  "quantization": "4-bit nf4, double quant, compute dtype bfloat16",
+  "prompt": "Does this pediatric chest X-ray show pneumonia? Begin your answer with Yes or No, then give a brief explanation of the findings.",
+  "seed": 42,
+  "synthetic_image_size": 896,
+  "gray_value": 127,
+  "noise": {
+    "mean": 127,
+    "std": 40,
+    "seed_base": 42
+  },
+  "max_new_tokens": 100,
+  "decoding": "greedy (do_sample=False)",
+  "alphas": [
+    0,
+    0.5,
+    1
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "bitsandbytes": "0.51.0"
+  }
+}

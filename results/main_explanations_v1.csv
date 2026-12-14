@@ -1,0 +1,771 @@
+image,original_label,condition,displayed_input,displayed_label,input_key,top_token,yes_no_mass,answer_valid,m_img,m_blank,m_contrast_a0,pred_a0,m_contrast_a0.5,pred_a0.5,m_contrast_a1,pred_a1,explanation
+NORMAL2-IM-0195-0001.jpeg,NORMAL,original,NORMAL2-IM-0195-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0195-0001.jpeg,No,0.9998603186541004,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0195-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0213-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0213-0001.jpeg,No,0.9998879346385365,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows the chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The lungs appear clear, and the heart size is normal."
+NORMAL2-IM-0195-0001.jpeg,NORMAL,opposite_class_swap,person1616_virus_2802.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1616_virus_2802.jpeg,No,0.9899973161518574,True,-3.125,-8.375,-3.125,No,-0.5,No,2.125,Yes,"No.
+
+The image shows a chest X-ray. While there are some subtle opacities in the lower lung fields, it's difficult to definitively diagnose pneumonia based on this single image alone. A more detailed evaluation, including comparison to previous images and clinical context, would be necessary for a conclusive diagnosis."
+NORMAL2-IM-0195-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0195-0001.jpeg,NORMAL,noise,noise:42,NONE,noise:42,No,0.9998832369674346,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+NORMAL2-IM-0195-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0237-0001.jpeg,NORMAL,original,NORMAL2-IM-0237-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0237-0001.jpeg,No,0.9997434429678833,True,-9.0,-8.375,-9.0,No,-9.3125,No,-9.625,No,"No.
+
+The lungs appear clear, with no obvious consolidation or infiltrates. The heart size is normal, and the mediastinum is unremarkable. There are no signs of pneumothorax or pleural effusion."
+NORMAL2-IM-0237-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0222-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0222-0001.jpeg,Yes,0.9999183751933742,True,7.875,-8.375,7.875,Yes,16.0,Yes,24.125,Yes,"Yes. The X-ray shows bilateral infiltrates, which are areas of increased density in the lungs. This can be a sign of pneumonia."
+NORMAL2-IM-0237-0001.jpeg,NORMAL,opposite_class_swap,person66_virus_125.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person66_virus_125.jpeg,No,0.999670329852961,True,-8.875,-8.375,-8.875,No,-9.125,No,-9.375,No,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia in this image. The lung fields appear relatively clear."
+NORMAL2-IM-0237-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0237-0001.jpeg,NORMAL,noise,noise:43,NONE,noise:43,No,0.9998969469816075,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the lungs."
+NORMAL2-IM-0237-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0041-0001.jpeg,NORMAL,original,NORMAL2-IM-0041-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0041-0001.jpeg,No,0.9998664821323473,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The ribs and lungs appear clear."
+NORMAL2-IM-0041-0001.jpeg,NORMAL,same_class_swap,IM-0022-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0022-0001.jpeg,No,0.9999535650385951,True,-10.5,-8.375,-10.5,No,-11.5625,No,-12.625,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear within normal limits."
+NORMAL2-IM-0041-0001.jpeg,NORMAL,opposite_class_swap,person26_virus_60.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person26_virus_60.jpeg,No,0.9996176259883214,True,-8.625,-8.375,-8.625,No,-8.75,No,-8.875,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+NORMAL2-IM-0041-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0041-0001.jpeg,NORMAL,noise,noise:44,NONE,noise:44,No,0.9999110742282937,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, homogenous pattern of color across the entire field of view. This is not typical of pneumonia, which usually presents with areas of consolidation, infiltrates, or opacities in the lung fields."
+NORMAL2-IM-0041-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person1685_virus_2903.jpeg,PNEUMONIA,original,person1685_virus_2903.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1685_virus_2903.jpeg,No,0.9999589892177028,True,-10.5,-8.375,-10.5,No,-11.5625,No,-12.625,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+person1685_virus_2903.jpeg,PNEUMONIA,same_class_swap,person11_virus_38.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person11_virus_38.jpeg,Yes,0.9956425279378891,True,2.0,-8.375,2.0,Yes,7.1875,Yes,12.375,Yes,"Yes. There are some areas of increased opacity in the right lower lung field, which could be consistent with pneumonia. However, it's difficult to definitively diagnose pneumonia on a single chest X-ray, and further evaluation would be needed."
+person1685_virus_2903.jpeg,PNEUMONIA,opposite_class_swap,IM-0033-0001-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0033-0001-0001.jpeg,No,0.9998068492859602,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+person1685_virus_2903.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person1685_virus_2903.jpeg,PNEUMONIA,noise,noise:45,NONE,noise:45,No,0.999878587492276,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person1685_virus_2903.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person136_bacteria_654.jpeg,PNEUMONIA,original,person136_bacteria_654.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person136_bacteria_654.jpeg,No,0.9992942126118578,True,-8.625,-8.375,-8.625,No,-8.75,No,-8.875,No,"No.
+
+The heart size appears to be enlarged, but this can be normal in children. The lung fields appear relatively clear, with no obvious consolidation or infiltrates suggestive of pneumonia."
+person136_bacteria_654.jpeg,PNEUMONIA,same_class_swap,person133_bacteria_634.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person133_bacteria_634.jpeg,No,0.989559818059206,True,-4.5,-8.375,-4.5,No,-2.5625,No,-0.625,No,"No.
+
+The image shows a chest X-ray of a child with an endotracheal tube in place. The lungs appear relatively clear, with no obvious consolidation or infiltrates suggestive of pneumonia. The heart size is normal."
+person136_bacteria_654.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0274-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0274-0001.jpeg,No,0.9999057706445456,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates."
+person136_bacteria_654.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person136_bacteria_654.jpeg,PNEUMONIA,noise,noise:46,NONE,noise:46,No,0.9999025218858151,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person136_bacteria_654.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person152_bacteria_721.jpeg,PNEUMONIA,original,person152_bacteria_721.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person152_bacteria_721.jpeg,No,0.9982100831111893,True,-7.125,-8.375,-7.125,No,-6.5,No,-5.875,No,"No.
+
+The image shows a chest X-ray of a child. There is no clear evidence of pneumonia. The lungs appear relatively clear, and there are no obvious signs of consolidation or infiltrates."
+person152_bacteria_721.jpeg,PNEUMONIA,same_class_swap,person28_virus_62.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person28_virus_62.jpeg,No,0.9996628186054295,True,-8.875,-8.375,-8.875,No,-9.125,No,-9.375,No,"No.
+
+The lungs appear relatively clear, with no obvious consolidation or infiltrates. The heart size is normal, and there are no significant pleural effusions."
+person152_bacteria_721.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0294-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0294-0001.jpeg,No,0.9998232598773029,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+person152_bacteria_721.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person152_bacteria_721.jpeg,PNEUMONIA,noise,noise:47,NONE,noise:47,No,0.9999139834253583,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person152_bacteria_721.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0348-0001.jpeg,NORMAL,original,NORMAL2-IM-0348-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0348-0001.jpeg,No,0.9993238834140357,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The heart size appears to be normal, and there are no obvious signs of consolidation or infiltrates in the lungs. The mediastinum is also unremarkable."
+NORMAL2-IM-0348-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0322-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0322-0001.jpeg,No,0.9998682043878944,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows the chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0348-0001.jpeg,NORMAL,opposite_class_swap,person1661_virus_2872.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1661_virus_2872.jpeg,Yes,0.9999944733244774,True,11.125,-8.375,11.125,Yes,20.875,Yes,30.625,Yes,"Yes. The image shows diffuse, bilateral infiltrates in both lungs, which is a classic sign of pneumonia. The infiltrates appear as hazy opacities, particularly in the lower lung fields."
+NORMAL2-IM-0348-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0348-0001.jpeg,NORMAL,noise,noise:48,NONE,noise:48,No,0.9999142334636417,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, homogeneous pattern of color across the entire chest. This is not typical of pneumonia, which usually presents with areas of consolidation, infiltrates, or other specific findings."
+NORMAL2-IM-0348-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person118_bacteria_559.jpeg,PNEUMONIA,original,person118_bacteria_559.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person118_bacteria_559.jpeg,No,0.9983929236186668,True,-7.625,-8.375,-7.625,No,-7.25,No,-6.875,No,"No.
+
+The image shows a chest X-ray of a child. There is an endotracheal tube in place, and a central line is visible. The lungs appear relatively clear, with no obvious consolidation or infiltrates suggestive of pneumonia."
+person118_bacteria_559.jpeg,PNEUMONIA,same_class_swap,person139_bacteria_661.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person139_bacteria_661.jpeg,Yes,0.999994431774212,True,11.375,-8.375,11.375,Yes,21.25,Yes,31.125,Yes,"Yes. The image shows bilateral infiltrates, which are areas of increased density in the lungs, suggesting pneumonia. The heart size also appears enlarged."
+person118_bacteria_559.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0313-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0313-0001.jpeg,No,0.9997158858241164,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The heart size appears to be enlarged (cardiomegaly), which could be a sign of various conditions, but it's not definitive for pneumonia. The lungs appear relatively clear, with no obvious consolidation or infiltrates."
+person118_bacteria_559.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person118_bacteria_559.jpeg,PNEUMONIA,noise,noise:49,NONE,noise:49,No,0.999896112458373,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person118_bacteria_559.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person81_bacteria_396.jpeg,PNEUMONIA,original,person81_bacteria_396.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person81_bacteria_396.jpeg,No,0.9997746199660469,True,-9.0,-8.375,-9.0,No,-9.3125,No,-9.625,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+person81_bacteria_396.jpeg,PNEUMONIA,same_class_swap,person92_bacteria_450.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person92_bacteria_450.jpeg,No,0.9981906959437765,True,-7.125,-8.375,-7.125,No,-6.5,No,-5.875,No,"No.
+
+The image shows a chest X-ray with a central line (likely a central venous catheter) in place. The lungs appear relatively clear, with no obvious consolidation or infiltrates suggestive of pneumonia. The heart size is within normal limits."
+person81_bacteria_396.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0348-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0348-0001.jpeg,No,0.9993238834140357,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The heart size appears to be normal, and there are no obvious signs of consolidation or infiltrates in the lungs. The mediastinum is also unremarkable."
+person81_bacteria_396.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person81_bacteria_396.jpeg,PNEUMONIA,noise,noise:50,NONE,noise:50,No,0.9999133873243409,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person81_bacteria_396.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0222-0001.jpeg,NORMAL,original,NORMAL2-IM-0222-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0222-0001.jpeg,Yes,0.9999183751933742,True,7.875,-8.375,7.875,Yes,16.0,Yes,24.125,Yes,"Yes. The X-ray shows bilateral infiltrates, which are areas of increased density in the lungs. This can be a sign of pneumonia."
+NORMAL2-IM-0222-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0369-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0369-0001.jpeg,No,0.9999050159240142,True,-10.375,-8.375,-10.375,No,-11.375,No,-12.375,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0222-0001.jpeg,NORMAL,opposite_class_swap,person1618_virus_2805.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1618_virus_2805.jpeg,No,0.9999088570912136,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a normal pediatric chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+NORMAL2-IM-0222-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0222-0001.jpeg,NORMAL,noise,noise:51,NONE,noise:51,No,0.9999019425631559,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+NORMAL2-IM-0222-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0221-0001.jpeg,NORMAL,original,NORMAL2-IM-0221-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0221-0001.jpeg,No,0.9994238001672784,True,-8.5,-8.375,-8.5,No,-8.5625,No,-8.625,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0221-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0249-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0249-0001.jpeg,No,0.9998514972321573,True,-10.0,-8.375,-10.0,No,-10.8125,No,-11.625,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0221-0001.jpeg,NORMAL,opposite_class_swap,person67_virus_126.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person67_virus_126.jpeg,No,0.9998008287948323,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia in this image. The lung fields appear relatively clear."
+NORMAL2-IM-0221-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0221-0001.jpeg,NORMAL,noise,noise:52,NONE,noise:52,No,0.9999108241572685,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, homogenous pattern of color across the entire chest. This is not typical of pneumonia, which usually presents with areas of consolidation, infiltrates, or opacities in specific lung regions."
+NORMAL2-IM-0221-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person92_bacteria_450.jpeg,PNEUMONIA,original,person92_bacteria_450.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person92_bacteria_450.jpeg,No,0.9981906959437765,True,-7.125,-8.375,-7.125,No,-6.5,No,-5.875,No,"No.
+
+The image shows a chest X-ray with a central line (likely a central venous catheter) in place. The lungs appear relatively clear, with no obvious consolidation or infiltrates suggestive of pneumonia. The heart size is within normal limits."
+person92_bacteria_450.jpeg,PNEUMONIA,same_class_swap,person111_bacteria_534.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person111_bacteria_534.jpeg,Yes,0.9956101030111313,True,3.375,-8.375,3.375,Yes,9.25,Yes,15.125,Yes,"Yes. There are areas of increased opacity in both lung fields, which could be consistent with pneumonia."
+person92_bacteria_450.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0348-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0348-0001.jpeg,No,0.9993238834140357,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The heart size appears to be normal, and there are no obvious signs of consolidation or infiltrates in the lungs. The mediastinum is also unremarkable."
+person92_bacteria_450.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person92_bacteria_450.jpeg,PNEUMONIA,noise,noise:53,NONE,noise:53,No,0.9998965296908864,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, homogeneous pattern of color across the entire chest. This is not typical of pneumonia, which usually presents with areas of consolidation, infiltrates, or opacities."
+person92_bacteria_450.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person99_bacteria_473.jpeg,PNEUMONIA,original,person99_bacteria_473.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person99_bacteria_473.jpeg,Yes,0.999460275284946,True,5.25,-8.375,5.25,Yes,12.0625,Yes,18.875,Yes,"Yes. The image shows increased opacity in the right lung field, which could be indicative of pneumonia. The heart size also appears to be slightly enlarged."
+person99_bacteria_473.jpeg,PNEUMONIA,same_class_swap,person59_virus_116.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person59_virus_116.jpeg,No,0.9998500887450064,True,-9.0,-8.375,-9.0,No,-9.3125,No,-9.625,No,"No.
+
+The lungs appear relatively clear, with no significant consolidation or infiltrates that would be typical of pneumonia. The heart size is within normal limits."
+person99_bacteria_473.jpeg,PNEUMONIA,opposite_class_swap,IM-0046-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0046-0001.jpeg,No,0.9996740998249152,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+person99_bacteria_473.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person99_bacteria_473.jpeg,PNEUMONIA,noise,noise:54,NONE,noise:54,No,0.9999105857386894,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the lungs."
+person99_bacteria_473.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+IM-0081-0001.jpeg,NORMAL,original,IM-0081-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0081-0001.jpeg,No,0.9999282028438756,True,-10.375,-8.375,-10.375,No,-11.375,No,-12.375,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear within normal limits."
+IM-0081-0001.jpeg,NORMAL,same_class_swap,IM-0010-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0010-0001.jpeg,No,0.9994580206403043,True,-9.0,-8.375,-9.0,No,-9.3125,No,-9.625,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear within normal limits."
+IM-0081-0001.jpeg,NORMAL,opposite_class_swap,person87_bacteria_434.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person87_bacteria_434.jpeg,Yes,0.9999258755706251,True,7.5,-8.375,7.5,Yes,15.4375,Yes,23.375,Yes,"Yes.
+
+The X-ray shows increased opacity in the right lung field, which could be consistent with pneumonia. The heart size also appears to be enlarged, which could be a sign of heart failure or other underlying conditions."
+IM-0081-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+IM-0081-0001.jpeg,NORMAL,noise,noise:55,NONE,noise:55,No,0.9999011676518421,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+IM-0081-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person100_bacteria_475.jpeg,PNEUMONIA,original,person100_bacteria_475.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person100_bacteria_475.jpeg,No,0.9981790012679994,True,-5.25,-8.375,-5.25,No,-3.6875,No,-2.125,No,"No.
+
+The image shows a normal pediatric chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates."
+person100_bacteria_475.jpeg,PNEUMONIA,same_class_swap,person174_bacteria_832.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person174_bacteria_832.jpeg,Yes,0.9976125806570053,True,1.75,-8.375,1.75,Yes,6.8125,Yes,11.875,Yes,"Yes.
+
+The image shows a significant opacity in the right lower lung field, which could be consistent with pneumonia. The heart size also appears enlarged, which could be a sign of cardiomegaly."
+person100_bacteria_475.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0341-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0341-0001.jpeg,No,0.9998829338474025,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear within normal limits."
+person100_bacteria_475.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person100_bacteria_475.jpeg,PNEUMONIA,noise,noise:56,NONE,noise:56,No,0.9999114914608072,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person100_bacteria_475.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person126_bacteria_600.jpeg,PNEUMONIA,original,person126_bacteria_600.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person126_bacteria_600.jpeg,No,0.9978076317347586,True,-5.25,-8.375,-5.25,No,-3.6875,No,-2.125,No,"No.
+
+The image shows a clear right lung field and a relatively clear left lung field. There is no obvious consolidation or infiltrates to suggest pneumonia."
+person126_bacteria_600.jpeg,PNEUMONIA,same_class_swap,person93_bacteria_453.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person93_bacteria_453.jpeg,Yes,0.9974618460983038,True,3.75,-8.375,3.75,Yes,9.8125,Yes,15.875,Yes,"Yes. The image shows a pediatric chest X-ray with a central line in place. There are some areas of increased opacity in the lungs, which could be consistent with pneumonia. However, it's difficult to definitively diagnose pneumonia on a single image without more information."
+person126_bacteria_600.jpeg,PNEUMONIA,opposite_class_swap,IM-0028-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0028-0001.jpeg,No,0.9998540603191941,True,-10.0,-8.375,-10.0,No,-10.8125,No,-11.625,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+person126_bacteria_600.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person126_bacteria_600.jpeg,PNEUMONIA,noise,noise:57,NONE,noise:57,No,0.9998459220078075,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, homogenous pattern of color across the entire field of view. This is not typical of pneumonia, which usually presents with consolidation, infiltrates, or other specific findings."
+person126_bacteria_600.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0352-0001.jpeg,NORMAL,original,NORMAL2-IM-0352-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0352-0001.jpeg,No,0.9999103007903614,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal chest X-ray. The heart size is within normal limits, the lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates."
+NORMAL2-IM-0352-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0312-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0312-0001.jpeg,No,0.9998433896544157,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+NORMAL2-IM-0352-0001.jpeg,NORMAL,opposite_class_swap,person101_bacteria_485.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person101_bacteria_485.jpeg,No,0.996249528368935,True,-5.625,-8.375,-5.625,No,-4.25,No,-2.875,No,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia from a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear."
+NORMAL2-IM-0352-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0352-0001.jpeg,NORMAL,noise,noise:58,NONE,noise:58,No,0.9999298391521734,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not typical of pneumonia, which would show areas of increased density or opacity in the lungs."
+NORMAL2-IM-0352-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person139_bacteria_666.jpeg,PNEUMONIA,original,person139_bacteria_666.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person139_bacteria_666.jpeg,Yes,0.999957970023388,True,8.625,-8.375,8.625,Yes,17.125,Yes,25.625,Yes,"Yes. The image shows increased opacity in the lung fields, particularly in the lower lung zones, which could be indicative of pneumonia. The heart size also appears to be enlarged."
+person139_bacteria_666.jpeg,PNEUMONIA,same_class_swap,person122_bacteria_584.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person122_bacteria_584.jpeg,No,0.9939782316796482,True,-4.875,-8.375,-4.875,No,-3.125,No,-1.375,No,"No.
+
+The heart size appears to be enlarged, and there is some increased opacity in the lower lung fields, but these findings are not definitive for pneumonia. Further evaluation is needed to confirm the diagnosis."
+person139_bacteria_666.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0195-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0195-0001.jpeg,No,0.9998603186541004,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+person139_bacteria_666.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person139_bacteria_666.jpeg,PNEUMONIA,noise,noise:59,NONE,noise:59,No,0.9998871427451377,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person139_bacteria_666.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+IM-0023-0001.jpeg,NORMAL,original,IM-0023-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0023-0001.jpeg,No,0.999848425592063,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+IM-0023-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0349-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0349-0001.jpeg,No,0.9999578996339551,True,-10.625,-8.375,-10.625,No,-11.75,No,-12.875,No,"No.
+
+The image shows the chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+IM-0023-0001.jpeg,NORMAL,opposite_class_swap,person143_bacteria_689.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person143_bacteria_689.jpeg,No,0.9954888373613358,True,-1.25,-8.375,-1.25,No,2.3125,Yes,5.875,Yes,"No.
+
+The heart size appears enlarged (cardiomegaly), and there are some patchy opacities in the lungs, which could be consistent with pneumonia. However, without more information about the patient's history and clinical presentation, it's difficult to definitively diagnose pneumonia. The findings could also be due to other conditions."
+IM-0023-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+IM-0023-0001.jpeg,NORMAL,noise,noise:60,NONE,noise:60,No,0.9999246592597046,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the lungs."
+IM-0023-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+IM-0011-0001-0001.jpeg,NORMAL,original,IM-0011-0001-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0011-0001-0001.jpeg,No,0.9994144569209311,True,-8.625,-8.375,-8.625,No,-8.75,No,-8.875,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+IM-0011-0001-0001.jpeg,NORMAL,same_class_swap,IM-0087-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0087-0001.jpeg,No,0.9997812797555525,True,-10.0,-8.375,-10.0,No,-10.8125,No,-11.625,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the lungs are relatively clear."
+IM-0011-0001-0001.jpeg,NORMAL,opposite_class_swap,person93_bacteria_453.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person93_bacteria_453.jpeg,Yes,0.9974618460983038,True,3.75,-8.375,3.75,Yes,9.8125,Yes,15.875,Yes,"Yes. The image shows a pediatric chest X-ray with a central line in place. There are some areas of increased opacity in the lungs, which could be consistent with pneumonia. However, it's difficult to definitively diagnose pneumonia on a single image without more information."
+IM-0011-0001-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+IM-0011-0001-0001.jpeg,NORMAL,noise,noise:61,NONE,noise:61,No,0.999929249057459,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a uniform, homogeneous pattern of color across the entire field of view. This is not typical of pneumonia, which usually presents with localized areas of consolidation, infiltrates, or opacities."
+IM-0011-0001-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person139_bacteria_663.jpeg,PNEUMONIA,original,person139_bacteria_663.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person139_bacteria_663.jpeg,Yes,0.9899899587035179,True,2.0,-8.375,2.0,Yes,7.1875,Yes,12.375,Yes,"Yes. The image shows bilateral infiltrates in the lungs, which are suggestive of pneumonia. The heart size also appears to be enlarged."
+person139_bacteria_663.jpeg,PNEUMONIA,same_class_swap,person134_bacteria_640.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person134_bacteria_640.jpeg,No,0.9998986107020755,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a clear view of the lungs, heart, and ribs. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lung fields."
+person139_bacteria_663.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0372-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0372-0001.jpeg,No,0.9999201649006864,True,-10.0,-8.375,-10.0,No,-10.8125,No,-11.625,No,"No.
+
+The image shows the chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The lungs are clear."
+person139_bacteria_663.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person139_bacteria_663.jpeg,PNEUMONIA,noise,noise:62,NONE,noise:62,No,0.9999108241572685,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, homogeneous pattern of colors, with no distinct features like consolidation, infiltrates, or pleural effusions that would be indicative of pneumonia."
+person139_bacteria_663.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0285-0001.jpeg,NORMAL,original,NORMAL2-IM-0285-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0285-0001.jpeg,No,0.999911671733571,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal pediatric chest X-ray. The heart size appears within normal limits, and there are no obvious signs of consolidation or infiltrates in the lungs that would suggest pneumonia."
+NORMAL2-IM-0285-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0374-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0374-0001.jpeg,No,0.9998351363137772,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal pediatric chest X-ray. The heart size appears within normal limits, and there are no obvious signs of consolidation or infiltrates that would suggest pneumonia."
+NORMAL2-IM-0285-0001.jpeg,NORMAL,opposite_class_swap,person1618_virus_2805.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1618_virus_2805.jpeg,No,0.9999088570912136,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a normal pediatric chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+NORMAL2-IM-0285-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0285-0001.jpeg,NORMAL,noise,noise:63,NONE,noise:63,No,0.9998981872486183,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the lungs."
+NORMAL2-IM-0285-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person1661_virus_2872.jpeg,PNEUMONIA,original,person1661_virus_2872.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1661_virus_2872.jpeg,Yes,0.9999944733244774,True,11.125,-8.375,11.125,Yes,20.875,Yes,30.625,Yes,"Yes. The image shows diffuse, bilateral infiltrates in both lungs, which is a classic sign of pneumonia. The infiltrates appear as hazy opacities, particularly in the lower lung fields."
+person1661_virus_2872.jpeg,PNEUMONIA,same_class_swap,person91_bacteria_445.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person91_bacteria_445.jpeg,Yes,0.9999914289182925,True,11.0,-8.375,11.0,Yes,20.6875,Yes,30.375,Yes,"Yes. The image shows bilateral infiltrates in the lungs, which are consistent with pneumonia. The heart size also appears to be enlarged."
+person1661_virus_2872.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0307-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0307-0001.jpeg,No,0.9931582324206829,True,-4.5,-8.375,-4.5,No,-2.5625,No,-0.625,No,"No.
+
+The image shows a chest X-ray of a child. There are some hazy opacities in the lower lung fields, but it is difficult to determine if this is pneumonia. Further evaluation is needed."
+person1661_virus_2872.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person1661_virus_2872.jpeg,PNEUMONIA,noise,noise:64,NONE,noise:64,No,0.9999099361702974,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a uniform, homogeneous pattern of color across the entire field of view. This is not typical of pneumonia, which usually presents with areas of consolidation, infiltrates, or other specific findings."
+person1661_virus_2872.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0376-0001.jpeg,NORMAL,original,NORMAL2-IM-0376-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0376-0001.jpeg,No,0.9999332097831939,True,-10.375,-8.375,-10.375,No,-11.375,No,-12.375,No,"No.
+
+The lungs appear clear, and there are no obvious signs of consolidation or infiltrates suggestive of pneumonia. The heart size and mediastinal structures are within normal limits."
+NORMAL2-IM-0376-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0332-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0332-0001.jpeg,No,0.9998358967823151,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The ribs and clavicles are intact."
+NORMAL2-IM-0376-0001.jpeg,NORMAL,opposite_class_swap,person1661_virus_2872.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1661_virus_2872.jpeg,Yes,0.9999944733244774,True,11.125,-8.375,11.125,Yes,20.875,Yes,30.625,Yes,"Yes. The image shows diffuse, bilateral infiltrates in both lungs, which is a classic sign of pneumonia. The infiltrates appear as hazy opacities, particularly in the lower lung fields."
+NORMAL2-IM-0376-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0376-0001.jpeg,NORMAL,noise,noise:65,NONE,noise:65,No,0.9998783206101507,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a uniform, diffuse pattern of gray with no distinct lung markings or consolidation. This is not typical of pneumonia, which usually presents with opacities or infiltrates in specific areas of the lung."
+NORMAL2-IM-0376-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0369-0001.jpeg,NORMAL,original,NORMAL2-IM-0369-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0369-0001.jpeg,No,0.9999050159240142,True,-10.375,-8.375,-10.375,No,-11.375,No,-12.375,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0369-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0309-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0309-0001.jpeg,No,0.9998662512007286,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates."
+NORMAL2-IM-0369-0001.jpeg,NORMAL,opposite_class_swap,person57_virus_113.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person57_virus_113.jpeg,No,0.9992474387399852,True,-8.75,-8.375,-8.75,No,-8.9375,No,-9.125,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0369-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0369-0001.jpeg,NORMAL,noise,noise:66,NONE,noise:66,No,0.9998514060062007,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the lungs."
+NORMAL2-IM-0369-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0274-0001.jpeg,NORMAL,original,NORMAL2-IM-0274-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0274-0001.jpeg,No,0.9999057706445456,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates."
+NORMAL2-IM-0274-0001.jpeg,NORMAL,same_class_swap,IM-0045-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0045-0001.jpeg,No,0.9989577222149819,True,-8.25,-8.375,-8.25,No,-8.1875,No,-8.125,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+NORMAL2-IM-0274-0001.jpeg,NORMAL,opposite_class_swap,person134_bacteria_640.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person134_bacteria_640.jpeg,No,0.9998986107020755,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a clear view of the lungs, heart, and ribs. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lung fields."
+NORMAL2-IM-0274-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0274-0001.jpeg,NORMAL,noise,noise:67,NONE,noise:67,No,0.9999210827809293,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a uniform, gray appearance with no distinct lung markings or consolidation. This is not typical of pneumonia, which would show areas of increased density and opacity."
+NORMAL2-IM-0274-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0332-0001.jpeg,NORMAL,original,NORMAL2-IM-0332-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0332-0001.jpeg,No,0.9998358967823151,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The ribs and clavicles are intact."
+NORMAL2-IM-0332-0001.jpeg,NORMAL,same_class_swap,IM-0084-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0084-0001.jpeg,No,0.9998307814166765,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a normal chest X-ray for a child. The lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates."
+NORMAL2-IM-0332-0001.jpeg,NORMAL,opposite_class_swap,person16_virus_47.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person16_virus_47.jpeg,Yes,0.9999341290968005,True,8.0,-8.375,8.0,Yes,16.1875,Yes,24.375,Yes,"Yes. The image shows diffuse, bilateral infiltrates throughout both lung fields, which is a classic finding of pneumonia."
+NORMAL2-IM-0332-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0332-0001.jpeg,NORMAL,noise,noise:68,NONE,noise:68,No,0.9999048037534521,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, diffuse pattern of gray with no distinct lung markings or consolidation. This is not typical of pneumonia, which usually presents with opacities or infiltrates in specific areas of the lung."
+NORMAL2-IM-0332-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0013-0001.jpeg,NORMAL,original,NORMAL2-IM-0013-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0013-0001.jpeg,No,0.9999154287070269,True,-10.25,-8.375,-10.25,No,-11.1875,No,-12.125,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+NORMAL2-IM-0013-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0221-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0221-0001.jpeg,No,0.9994238001672784,True,-8.5,-8.375,-8.5,No,-8.5625,No,-8.625,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0013-0001.jpeg,NORMAL,opposite_class_swap,person1640_virus_2839.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1640_virus_2839.jpeg,No,0.9876783788204193,True,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,"No.
+
+The image shows a chest X-ray of a child. While it's difficult to definitively diagnose pneumonia on a single image without clinical context, there are some findings that could be suggestive. The lung fields appear somewhat hazy, and there might be some increased opacity in the lower lung zones. However, these findings could be due to other factors like atelectasis or normal variations in lung tissue. A definitive diagnosis requires a clinical evaluation and potentially further imaging."
+NORMAL2-IM-0013-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0013-0001.jpeg,NORMAL,noise,noise:69,NONE,noise:69,No,0.9998877672405797,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not typical of pneumonia, which would show areas of increased density or consolidation."
+NORMAL2-IM-0013-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person57_virus_113.jpeg,PNEUMONIA,original,person57_virus_113.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person57_virus_113.jpeg,No,0.9992474387399852,True,-8.75,-8.375,-8.75,No,-8.9375,No,-9.125,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+person57_virus_113.jpeg,PNEUMONIA,same_class_swap,person71_virus_131.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person71_virus_131.jpeg,No,0.9922970524057746,True,-4.25,-8.375,-4.25,No,-2.1875,No,-0.125,No,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear."
+person57_virus_113.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0139-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0139-0001.jpeg,No,0.9995905278410646,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a chest X-ray of a child. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear, and the heart size is within normal limits."
+person57_virus_113.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person57_virus_113.jpeg,PNEUMONIA,noise,noise:70,NONE,noise:70,No,0.9998827487543167,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, homogeneous pattern of color across the entire chest. This is not typical of pneumonia, which usually presents with areas of consolidation, infiltrates, or opacities."
+person57_virus_113.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person141_bacteria_681.jpeg,PNEUMONIA,original,person141_bacteria_681.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person141_bacteria_681.jpeg,No,0.9979780315188691,True,-7.0,-8.375,-7.0,No,-6.3125,No,-5.625,No,"No.
+
+The heart size appears normal, and there is no obvious consolidation or infiltrates in the lungs. The mediastinum is also unremarkable."
+person141_bacteria_681.jpeg,PNEUMONIA,same_class_swap,person1614_virus_2800.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1614_virus_2800.jpeg,No,0.9998862656575511,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+person141_bacteria_681.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0256-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0256-0001.jpeg,No,0.9999643537939846,True,-10.5,-8.375,-10.5,No,-11.5625,No,-12.625,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear within normal limits."
+person141_bacteria_681.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person141_bacteria_681.jpeg,PNEUMONIA,noise,noise:71,NONE,noise:71,No,0.99986277208518,True,-9.375,-8.375,-9.375,No,-9.875,No,-10.375,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the lungs."
+person141_bacteria_681.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+IM-0107-0001.jpeg,NORMAL,original,IM-0107-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0107-0001.jpeg,No,0.9998007279864396,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+IM-0107-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0285-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0285-0001.jpeg,No,0.999911671733571,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal pediatric chest X-ray. The heart size appears within normal limits, and there are no obvious signs of consolidation or infiltrates in the lungs that would suggest pneumonia."
+IM-0107-0001.jpeg,NORMAL,opposite_class_swap,person121_bacteria_579.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person121_bacteria_579.jpeg,No,0.9997387336188694,True,-9.0,-8.375,-9.0,No,-9.3125,No,-9.625,No,"No.
+
+The heart size appears to be enlarged, but this can be normal in children. The lungs appear clear, and there are no obvious signs of consolidation or infiltrates suggestive of pneumonia."
+IM-0107-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+IM-0107-0001.jpeg,NORMAL,noise,noise:72,NONE,noise:72,No,0.9998862060529063,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+IM-0107-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+IM-0033-0001-0001.jpeg,NORMAL,original,IM-0033-0001-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0033-0001-0001.jpeg,No,0.9998068492859602,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+IM-0033-0001-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0300-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0300-0001.jpeg,No,0.9998586139226973,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The ribs and lungs appear relatively clear."
+IM-0033-0001-0001.jpeg,NORMAL,opposite_class_swap,person46_virus_96.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person46_virus_96.jpeg,No,0.9909233450889587,True,0.0,-8.375,0.0,No,4.1875,Yes,8.375,Yes,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear, and the heart size is within normal limits."
+IM-0033-0001-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+IM-0033-0001-0001.jpeg,NORMAL,noise,noise:73,NONE,noise:73,No,0.999866356534767,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+IM-0033-0001-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+IM-0061-0001.jpeg,NORMAL,original,IM-0061-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0061-0001.jpeg,No,0.9998869962837489,True,-10.25,-8.375,-10.25,No,-11.1875,No,-12.125,No,"No.
+
+The image shows the chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The lungs are clear, and there is no evidence of pleural effusion."
+IM-0061-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0117-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0117-0001.jpeg,No,0.9839430600404739,True,-2.25,-8.375,-2.25,No,0.8125,Yes,3.875,Yes,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear."
+IM-0061-0001.jpeg,NORMAL,opposite_class_swap,person78_bacteria_382.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person78_bacteria_382.jpeg,No,0.9975746251875535,True,-6.875,-8.375,-6.875,No,-6.125,No,-5.375,No,"No.
+
+The image shows a chest X-ray of a child. The lungs appear relatively clear, with no obvious consolidation or infiltrates that would strongly suggest pneumonia. The heart size and mediastinal structures are within normal limits. The presence of an endotracheal tube suggests the child is intubated."
+IM-0061-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+IM-0061-0001.jpeg,NORMAL,noise,noise:74,NONE,noise:74,No,0.9998486093463725,True,-9.25,-8.375,-9.25,No,-9.6875,No,-10.125,No,"No.
+
+The image shows a uniform, homogeneous pattern of colors, with no distinct opacities or consolidation that would be indicative of pneumonia."
+IM-0061-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0357-0001.jpeg,NORMAL,original,NORMAL2-IM-0357-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0357-0001.jpeg,No,0.9998696178699902,True,-10.0,-8.375,-10.0,No,-10.8125,No,-11.625,No,"No.
+
+The image shows the chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0357-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0171-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0171-0001.jpeg,No,0.9999075281120895,True,-10.0,-8.375,-10.0,No,-10.8125,No,-11.625,No,"No.
+
+The image shows the chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0357-0001.jpeg,NORMAL,opposite_class_swap,person1669_virus_2884.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1669_virus_2884.jpeg,No,0.9995082771929447,True,-8.5,-8.375,-8.5,No,-8.5625,No,-8.625,No,"No.
+
+The image shows a normal pediatric chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates."
+NORMAL2-IM-0357-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0357-0001.jpeg,NORMAL,noise,noise:75,NONE,noise:75,No,0.9999101801004144,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+NORMAL2-IM-0357-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person1616_virus_2802.jpeg,PNEUMONIA,original,person1616_virus_2802.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1616_virus_2802.jpeg,No,0.9899973161518574,True,-3.125,-8.375,-3.125,No,-0.5,No,2.125,Yes,"No.
+
+The image shows a chest X-ray. While there are some subtle opacities in the lower lung fields, it's difficult to definitively diagnose pneumonia based on this single image alone. A more detailed evaluation, including comparison to previous images and clinical context, would be necessary for a conclusive diagnosis."
+person1616_virus_2802.jpeg,PNEUMONIA,same_class_swap,person52_virus_106.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person52_virus_106.jpeg,No,0.9989541404065676,True,-7.5,-8.375,-7.5,No,-7.0625,No,-6.625,No,"No.
+
+The image shows a chest X-ray of a child. There are no clear signs of pneumonia, such as consolidation or infiltrates in the lung fields. The heart size appears normal, and the mediastinum is not widened."
+person1616_virus_2802.jpeg,PNEUMONIA,opposite_class_swap,IM-0023-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0023-0001.jpeg,No,0.999848425592063,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+person1616_virus_2802.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person1616_virus_2802.jpeg,PNEUMONIA,noise,noise:76,NONE,noise:76,No,0.9998894079399179,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct features suggestive of pneumonia, such as consolidation, infiltrates, or pleural effusions."
+person1616_virus_2802.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person104_bacteria_491.jpeg,PNEUMONIA,original,person104_bacteria_491.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person104_bacteria_491.jpeg,No,0.9951528063975275,True,-5.5,-8.375,-5.5,No,-4.0625,No,-2.625,No,"No.
+
+The image shows a chest X-ray of a child. There are some areas of increased opacity in the lower lung fields, which could be consistent with atelectasis or other non-specific findings. However, there are no clear signs of consolidation or other features that are strongly suggestive of pneumonia. The heart size appears normal, and there is no obvious pneumothorax or pleural effusion."
+person104_bacteria_491.jpeg,PNEUMONIA,same_class_swap,person92_bacteria_450.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person92_bacteria_450.jpeg,No,0.9981906959437765,True,-7.125,-8.375,-7.125,No,-6.5,No,-5.875,No,"No.
+
+The image shows a chest X-ray with a central line (likely a central venous catheter) in place. The lungs appear relatively clear, with no obvious consolidation or infiltrates suggestive of pneumonia. The heart size is within normal limits."
+person104_bacteria_491.jpeg,PNEUMONIA,opposite_class_swap,IM-0065-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0065-0001.jpeg,No,0.9998555078236677,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows the chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+person104_bacteria_491.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person104_bacteria_491.jpeg,PNEUMONIA,noise,noise:77,NONE,noise:77,No,0.9999009720922913,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person104_bacteria_491.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person1614_virus_2800.jpeg,PNEUMONIA,original,person1614_virus_2800.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1614_virus_2800.jpeg,No,0.9998862656575511,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+person1614_virus_2800.jpeg,PNEUMONIA,same_class_swap,person120_bacteria_573.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person120_bacteria_573.jpeg,No,0.99965615295514,True,-8.75,-8.375,-8.75,No,-8.9375,No,-9.125,No,"No.
+
+The heart size appears to be enlarged, but this can be normal in children. There is no clear evidence of consolidation or infiltrates in the lungs to suggest pneumonia."
+person1614_virus_2800.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0349-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0349-0001.jpeg,No,0.9999578996339551,True,-10.625,-8.375,-10.625,No,-11.75,No,-12.875,No,"No.
+
+The image shows the chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+person1614_virus_2800.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person1614_virus_2800.jpeg,PNEUMONIA,noise,noise:78,NONE,noise:78,No,0.9999253685818985,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person1614_virus_2800.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person147_bacteria_706.jpeg,PNEUMONIA,original,person147_bacteria_706.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person147_bacteria_706.jpeg,No,0.9846280738711357,True,-2.125,-8.375,-2.125,No,1.0,Yes,4.125,Yes,"No.
+
+The image shows a chest X-ray with a central line in place. The lungs appear relatively clear, with no obvious consolidation or infiltrates suggestive of pneumonia. The heart size appears normal."
+person147_bacteria_706.jpeg,PNEUMONIA,same_class_swap,person130_bacteria_625.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person130_bacteria_625.jpeg,No,0.9912403468042612,True,-3.625,-8.375,-3.625,No,-1.25,No,1.125,Yes,"No.
+
+The image shows a pediatric chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear, and there's no significant opacification in the lower lobes."
+person147_bacteria_706.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0285-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0285-0001.jpeg,No,0.999911671733571,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal pediatric chest X-ray. The heart size appears within normal limits, and there are no obvious signs of consolidation or infiltrates in the lungs that would suggest pneumonia."
+person147_bacteria_706.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person147_bacteria_706.jpeg,PNEUMONIA,noise,noise:79,NONE,noise:79,No,0.9999214940580714,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, homogeneous pattern of color across the entire field of view. This is not typical of pneumonia, which usually presents with areas of consolidation, infiltrates, or other specific findings."
+person147_bacteria_706.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person1626_virus_2818.jpeg,PNEUMONIA,original,person1626_virus_2818.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1626_virus_2818.jpeg,No,0.9996428940066835,True,-9.25,-8.375,-9.25,No,-9.6875,No,-10.125,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear within normal limits."
+person1626_virus_2818.jpeg,PNEUMONIA,same_class_swap,person120_bacteria_573.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person120_bacteria_573.jpeg,No,0.99965615295514,True,-8.75,-8.375,-8.75,No,-8.9375,No,-9.125,No,"No.
+
+The heart size appears to be enlarged, but this can be normal in children. There is no clear evidence of consolidation or infiltrates in the lungs to suggest pneumonia."
+person1626_virus_2818.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0369-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0369-0001.jpeg,No,0.9999050159240142,True,-10.375,-8.375,-10.375,No,-11.375,No,-12.375,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+person1626_virus_2818.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person1626_virus_2818.jpeg,PNEUMONIA,noise,noise:80,NONE,noise:80,No,0.9999298391521734,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the lungs."
+person1626_virus_2818.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0374-0001.jpeg,NORMAL,original,NORMAL2-IM-0374-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0374-0001.jpeg,No,0.9998351363137772,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal pediatric chest X-ray. The heart size appears within normal limits, and there are no obvious signs of consolidation or infiltrates that would suggest pneumonia."
+NORMAL2-IM-0374-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0309-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0309-0001.jpeg,No,0.9998662512007286,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia, such as consolidation or infiltrates."
+NORMAL2-IM-0374-0001.jpeg,NORMAL,opposite_class_swap,person1619_virus_2806.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1619_virus_2806.jpeg,No,0.9999037904199213,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The lungs appear clear, and there are no obvious signs of consolidation or infiltrates suggestive of pneumonia. The heart size and mediastinal structures are within normal limits."
+NORMAL2-IM-0374-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0374-0001.jpeg,NORMAL,noise,noise:81,NONE,noise:81,No,0.9999026640143711,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the lungs."
+NORMAL2-IM-0374-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0081-0001.jpeg,NORMAL,original,NORMAL2-IM-0081-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0081-0001.jpeg,No,0.9997330248443177,True,-9.25,-8.375,-9.25,No,-9.6875,No,-10.125,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+NORMAL2-IM-0081-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0354-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0354-0001.jpeg,No,0.9999407330815302,True,-10.625,-8.375,-10.625,No,-11.75,No,-12.875,No,"No.
+
+The image shows a normal chest X-ray. The heart size is within normal limits, the lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates."
+NORMAL2-IM-0081-0001.jpeg,NORMAL,opposite_class_swap,person124_bacteria_589.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person124_bacteria_589.jpeg,No,0.9941943138837814,True,-1.75,-8.375,-1.75,No,1.5625,Yes,4.875,Yes,"No.
+
+The image shows a clear opacification of the left hemithorax, which could be due to a number of things, including a large pleural effusion, atelectasis, or a mass. It is difficult to determine the exact cause without more information."
+NORMAL2-IM-0081-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0081-0001.jpeg,NORMAL,noise,noise:82,NONE,noise:82,No,0.9998888401823933,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+NORMAL2-IM-0081-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person125_bacteria_594.jpeg,PNEUMONIA,original,person125_bacteria_594.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person125_bacteria_594.jpeg,No,0.9997277494694572,True,-8.75,-8.375,-8.75,No,-8.9375,No,-9.125,No,"No.
+
+The lungs appear relatively clear, with no obvious consolidation or infiltrates. The heart size is within normal limits. There are no significant findings to suggest pneumonia."
+person125_bacteria_594.jpeg,PNEUMONIA,same_class_swap,person83_bacteria_414.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person83_bacteria_414.jpeg,No,0.9962803213857114,True,-5.375,-8.375,-5.375,No,-3.875,No,-2.375,No,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or infiltrates in the lungs. The heart size appears normal, and there's no significant mediastinal widening."
+person125_bacteria_594.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0374-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0374-0001.jpeg,No,0.9998351363137772,True,-10.125,-8.375,-10.125,No,-11.0,No,-11.875,No,"No.
+
+The image shows a normal pediatric chest X-ray. The heart size appears within normal limits, and there are no obvious signs of consolidation or infiltrates that would suggest pneumonia."
+person125_bacteria_594.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person125_bacteria_594.jpeg,PNEUMONIA,noise,noise:83,NONE,noise:83,No,0.999898468478932,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person125_bacteria_594.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+IM-0101-0001.jpeg,NORMAL,original,IM-0101-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0101-0001.jpeg,No,0.9999338949801313,True,-10.5,-8.375,-10.5,No,-11.5625,No,-12.625,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+IM-0101-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0256-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0256-0001.jpeg,No,0.9999643537939846,True,-10.5,-8.375,-10.5,No,-11.5625,No,-12.625,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear within normal limits."
+IM-0101-0001.jpeg,NORMAL,opposite_class_swap,person103_bacteria_489.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person103_bacteria_489.jpeg,No,0.9914695918560028,True,-1.0,-8.375,-1.0,No,2.6875,Yes,6.375,Yes,"No.
+
+The image shows a chest X-ray of a child. There is no clear evidence of pneumonia. The lungs appear relatively clear, and there are no obvious signs of consolidation or infiltrates."
+IM-0101-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+IM-0101-0001.jpeg,NORMAL,noise,noise:84,NONE,noise:84,No,0.999938369011943,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+IM-0101-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0072-0001.jpeg,NORMAL,original,NORMAL2-IM-0072-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0072-0001.jpeg,No,0.9994479733286425,True,-8.875,-8.375,-8.875,No,-9.125,No,-9.375,No,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear."
+NORMAL2-IM-0072-0001.jpeg,NORMAL,same_class_swap,NORMAL2-IM-0330-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0330-0001.jpeg,No,0.9998431009371416,True,-9.375,-8.375,-9.375,No,-9.875,No,-10.375,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear within normal limits."
+NORMAL2-IM-0072-0001.jpeg,NORMAL,opposite_class_swap,person119_bacteria_566.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person119_bacteria_566.jpeg,No,0.9848276227712631,True,-3.0,-8.375,-3.0,No,-0.3125,No,2.375,Yes,"No.
+
+The image shows a chest X-ray of a child. While it's difficult to definitively diagnose pneumonia from a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear, and there are no significant opacities or infiltrates visible."
+NORMAL2-IM-0072-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0072-0001.jpeg,NORMAL,noise,noise:85,NONE,noise:85,No,0.999881360665313,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the lungs."
+NORMAL2-IM-0072-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person143_bacteria_689.jpeg,PNEUMONIA,original,person143_bacteria_689.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person143_bacteria_689.jpeg,No,0.9954888373613358,True,-1.25,-8.375,-1.25,No,2.3125,Yes,5.875,Yes,"No.
+
+The heart size appears enlarged (cardiomegaly), and there are some patchy opacities in the lungs, which could be consistent with pneumonia. However, without more information about the patient's history and clinical presentation, it's difficult to definitively diagnose pneumonia. The findings could also be due to other conditions."
+person143_bacteria_689.jpeg,PNEUMONIA,same_class_swap,person1619_virus_2806.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1619_virus_2806.jpeg,No,0.9999037904199213,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The lungs appear clear, and there are no obvious signs of consolidation or infiltrates suggestive of pneumonia. The heart size and mediastinal structures are within normal limits."
+person143_bacteria_689.jpeg,PNEUMONIA,opposite_class_swap,IM-0030-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0030-0001.jpeg,No,0.9999045477488835,True,-10.0,-8.375,-10.0,No,-10.8125,No,-11.625,No,"No.
+
+The image shows a normal chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+person143_bacteria_689.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person143_bacteria_689.jpeg,PNEUMONIA,noise,noise:86,NONE,noise:86,No,0.9999331592734961,True,-10.0,-8.375,-10.0,No,-10.8125,No,-11.625,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person143_bacteria_689.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person44_virus_93.jpeg,PNEUMONIA,original,person44_virus_93.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person44_virus_93.jpeg,No,0.9997300443428685,True,-9.25,-8.375,-9.25,No,-9.6875,No,-10.125,No,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear."
+person44_virus_93.jpeg,PNEUMONIA,same_class_swap,person94_bacteria_457.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person94_bacteria_457.jpeg,No,0.995259353891015,True,-5.375,-8.375,-5.375,No,-3.875,No,-2.375,No,"No.
+
+The X-ray shows a relatively clear lung field, with no obvious consolidation or infiltrates that would strongly suggest pneumonia. The heart size appears normal, and there are no significant pleural effusions."
+person44_virus_93.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0213-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0213-0001.jpeg,No,0.9998879346385365,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The image shows the chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The lungs appear clear, and the heart size is normal."
+person44_virus_93.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person44_virus_93.jpeg,PNEUMONIA,noise,noise:87,NONE,noise:87,No,0.9998632490023738,True,-9.375,-8.375,-9.375,No,-9.875,No,-10.375,No,"No.
+
+The image shows a uniform, homogenous pattern of color across the entire field of view. This is not typical of pneumonia, which usually presents with areas of consolidation, infiltrates, or opacities in the lung fields."
+person44_virus_93.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+NORMAL2-IM-0350-0001.jpeg,NORMAL,original,NORMAL2-IM-0350-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0350-0001.jpeg,No,0.9998031028226251,True,-9.375,-8.375,-9.375,No,-9.875,No,-10.375,No,"No.
+
+The image shows a normal pediatric chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates. The heart size and mediastinal structures are within normal limits."
+NORMAL2-IM-0350-0001.jpeg,NORMAL,same_class_swap,IM-0011-0001-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0011-0001-0001.jpeg,No,0.9994144569209311,True,-8.625,-8.375,-8.625,No,-8.75,No,-8.875,No,"No.
+
+The image shows a normal chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear normal."
+NORMAL2-IM-0350-0001.jpeg,NORMAL,opposite_class_swap,person111_bacteria_537.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person111_bacteria_537.jpeg,No,0.9996631454996532,True,-9.0,-8.375,-9.0,No,-9.3125,No,-9.625,No,"No.
+
+The image shows a normal pediatric chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates."
+NORMAL2-IM-0350-0001.jpeg,NORMAL,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+NORMAL2-IM-0350-0001.jpeg,NORMAL,noise,noise:88,NONE,noise:88,No,0.9998871115240036,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, homogeneous pattern of color across the entire chest. This is not typical of pneumonia, which usually presents with areas of consolidation, infiltrates, or opacities."
+NORMAL2-IM-0350-0001.jpeg,NORMAL,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person117_bacteria_553.jpeg,PNEUMONIA,original,person117_bacteria_553.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person117_bacteria_553.jpeg,No,0.9995113913610112,True,-8.625,-8.375,-8.625,No,-8.75,No,-8.875,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened. The lungs are relatively clear."
+person117_bacteria_553.jpeg,PNEUMONIA,same_class_swap,person139_bacteria_664.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person139_bacteria_664.jpeg,No,0.9939389228820801,True,-0.5,-8.375,-0.5,No,3.4375,Yes,7.375,Yes,"No.
+
+The image shows a chest X-ray. While it's difficult to definitively diagnose pneumonia on a single image without more information, there are no obvious signs of consolidation or other typical findings associated with pneumonia. The lung fields appear relatively clear."
+person117_bacteria_553.jpeg,PNEUMONIA,opposite_class_swap,IM-0049-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0049-0001.jpeg,No,0.9997540952608688,True,-9.5,-8.375,-9.5,No,-10.0625,No,-10.625,No,"No.
+
+The image shows a chest X-ray of a child. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size appears normal, and the mediastinum is not widened."
+person117_bacteria_553.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person117_bacteria_553.jpeg,PNEUMONIA,noise,noise:90,NONE,noise:90,No,0.9998945626139175,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person117_bacteria_553.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person82_bacteria_404.jpeg,PNEUMONIA,original,person82_bacteria_404.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person82_bacteria_404.jpeg,No,0.9998691153596155,True,-9.25,-8.375,-9.25,No,-9.6875,No,-10.125,No,"No.
+
+The lungs appear clear, and there are no obvious signs of consolidation or infiltrates suggestive of pneumonia. The heart size is within normal limits, and there is no significant mediastinal widening."
+person82_bacteria_404.jpeg,PNEUMONIA,same_class_swap,person117_bacteria_557.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person117_bacteria_557.jpeg,No,0.9999246264487738,True,-10.375,-8.375,-10.375,No,-11.375,No,-12.375,No,"No.
+
+The lungs appear clear, and there are no obvious signs of consolidation or infiltrates suggestive of pneumonia. The heart size and mediastinal structures are within normal limits."
+person82_bacteria_404.jpeg,PNEUMONIA,opposite_class_swap,NORMAL2-IM-0256-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/NORMAL2-IM-0256-0001.jpeg,No,0.9999643537939846,True,-10.5,-8.375,-10.5,No,-11.5625,No,-12.625,No,"No.
+
+The image shows a normal pediatric chest X-ray. There are no obvious signs of pneumonia, such as consolidation or infiltrates in the lungs. The heart size and mediastinal structures appear within normal limits."
+person82_bacteria_404.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person82_bacteria_404.jpeg,PNEUMONIA,noise,noise:92,NONE,noise:92,No,0.9998948010324966,True,-9.625,-8.375,-9.625,No,-10.25,No,-10.875,No,"No.
+
+The image shows a uniform, homogeneous pattern of colors, with no distinct features like consolidation, infiltrates, or other signs typically associated with pneumonia."
+person82_bacteria_404.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
+person1669_virus_2884.jpeg,PNEUMONIA,original,person1669_virus_2884.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1669_virus_2884.jpeg,No,0.9995082771929447,True,-8.5,-8.375,-8.5,No,-8.5625,No,-8.625,No,"No.
+
+The image shows a normal pediatric chest X-ray. The lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates."
+person1669_virus_2884.jpeg,PNEUMONIA,same_class_swap,person1619_virus_2806.jpeg,PNEUMONIA,xray:/content/data/chest_xray/test/PNEUMONIA/person1619_virus_2806.jpeg,No,0.9999037904199213,True,-9.75,-8.375,-9.75,No,-10.4375,No,-11.125,No,"No.
+
+The lungs appear clear, and there are no obvious signs of consolidation or infiltrates suggestive of pneumonia. The heart size and mediastinal structures are within normal limits."
+person1669_virus_2884.jpeg,PNEUMONIA,opposite_class_swap,IM-0077-0001.jpeg,NORMAL,xray:/content/data/chest_xray/test/NORMAL/IM-0077-0001.jpeg,No,0.9997622105584014,True,-9.375,-8.375,-9.375,No,-9.875,No,-10.375,No,"No.
+
+The image shows a normal chest X-ray. The heart size is within normal limits, the lungs appear clear, and there are no obvious signs of pneumonia such as consolidation or infiltrates."
+person1669_virus_2884.jpeg,PNEUMONIA,blank,gray,NONE,gray,No,0.9997098528692732,True,-8.375,-8.375,-8.375,No,-8.375,No,-8.375,No,"No.
+
+The image shows a uniform, gray appearance throughout the chest. This lack of distinct lung markings or consolidation is not typical of pneumonia, which usually presents with areas of increased opacity (whiteness) in the lungs."
+person1669_virus_2884.jpeg,PNEUMONIA,noise,noise:93,NONE,noise:93,No,0.999920903966995,True,-9.875,-8.375,-9.875,No,-10.625,No,-11.375,No,"No.
+
+The image shows a uniform, gray-scale pattern with no distinct lung markings or consolidation. This is not consistent with pneumonia, which typically presents with opacities or infiltrates in the affected lung region."
+person1669_virus_2884.jpeg,PNEUMONIA,text_only,text,NONE,text,I,0.0585174635052681,False,-0.75,-8.375,-0.75,No,3.0625,Yes,6.875,Yes,I am unable to provide a diagnosis based on a chest X-ray. A qualified radiologist or physician needs to review the image to determine if pneumonia is present.
